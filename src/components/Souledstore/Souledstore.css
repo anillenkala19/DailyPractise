@@ -1,0 +1,33 @@
+.main{
+    margin: auto;
+    height: auto;
+    width: 100%;
+    /* border: 2px solid; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px; 
+    background-color: rgb(208, 223, 218);
+    padding: 20px ;
+    
+}
+ h1{
+   color: rgb(216, 18, 51);
+    
+}
+.info{
+    height: 300px;
+    width: auto;
+    /* border: 2px solid; */
+    border-radius: 30px;
+    margin-top: 20px;
+    background-color: rgb(232, 225, 225);
+}
+.info img{
+height: 180px;
+width: 180px;
+/* border: 2px solid; */
+border-radius: 15px;
+}
+.info p{
+    color: black;
+}
